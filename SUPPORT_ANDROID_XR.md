@@ -1,19 +1,25 @@
-# FlexVision Support — Android XR
+# FlexVision Support — Android
 
-FlexVision is a line-drawing puzzle game for Android XR devices, published by Meshy on Google Play.
+FlexVision is a line-drawing puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-FlexVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+On a phone, FlexVision fills the screen in portrait; on a tablet, turn it any way you like. Tap to press, and drag with your finger. Swipe in from the edge of the screen only to show the system bars.
 
-- **The goal:** reshape your line until it matches the small target picture on the left.
-- **Add a corner:** look at the middle of a line, pinch and drag. Release on a grid dot and a new corner appears there. Release anywhere else and the line springs back.
+On a headset, FlexVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+
+- **The goal:** reshape your line until it matches the small target picture (above the board on a phone, on the left elsewhere).
+- **Add a corner:** drag the middle of a line (on a headset, look at it, pinch and drag). Release on a grid dot and a new corner appears there. Release anywhere else and the line springs back.
 - **Progress:** the percentage under the target shows how much of it your line covers.
 - **Undo** takes back your last corner, **Restart** starts the level over. There is no timer and no move limit.
 - **Stars:** three stars for solving a level in the fewest possible moves (par), two within 20 % of par, one otherwise.
 - **Stuck?** The lightbulb draws the solution for you, corner by corner. It uses one solution credit the first time you watch a level's solution; after that it's free for that level. Watching never counts as solving: the board goes back to the start for you to finish.
-- **Back** closes a window, then leaves the level.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -36,7 +42,7 @@ FlexVision opens as a window in your space. Look and pinch (or point with your h
 
 ## Privacy
 
-See the [FlexVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [FlexVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
